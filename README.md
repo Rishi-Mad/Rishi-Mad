@@ -1,194 +1,48 @@
-<div align="center">
+# Rishi Madipalli
 
-  <!-- animated typing title with neutral blue theme -->
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=40&duration=2200&pause=700&color=4A90E2&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=hey%2C+i'm+Rishi+%F0%9F%91%8B;AI+%2B+systems+engineer+building+useful+tools" alt="typing intro" />
+**I design and verify digital hardware.** I study computer engineering at Purdue University (May 2028), and ASIC design and verification is the work I want to do.
 
-  <!-- badges with neutral blue theme -->
-  <a href="https://github.com/Rishi-Mad?tab=followers">
-    <img src="https://img.shields.io/github/followers/Rishi-Mad?label=Followers&style=flat&color=4A90E2&labelColor=E8F4F8" alt="GitHub followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Rishi-Mad&style=flat&color=5B9BD5" alt="Profile views" />
-  <a href="mailto:rishimadipalli@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-5B9BD5?style=flat&logo=gmail&logoColor=white" alt="Email contact" />
-  </a>
-  <a href="https://www.linkedin.com/in/rishi-madipalli-123a89289/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-4A90E2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
+[Portfolio](https://rishi-mad.github.io/) · [LinkedIn](https://www.linkedin.com/in/rishi-madipalli-123a89289/) · [Email](mailto:rishimadipalli@gmail.com)
 
-</div>
+## My chip
 
----
+![A piece of the Pong chip layout in KLayout, with every layer visible](chip.png)
 
-### 👨‍💻 About Me
+This is a piece of my two-player VGA Pong chip, straight from KLayout with every layer switched on. I took it from SystemVerilog to GDSII on SkyWater 130 nm.
 
-- 🧰 **Builder**: I focus on clean APIs, explainability, and fast UX that helps people *do work*
-- 💼 **Fisker IT**: Built features with **React/TypeScript/Python** and optimized dev experience with **Vite HMR**
-- 🔧 **EPICS**: Developed embedded systems with **microcontrollers** for real-world engineering projects
-- 🧪 **SoC Extension Tech**: Research in **circuits and digital design**, benchmarked **AFTx07 accelerator**
-- 🎯 **Current Focus**: Building RISC-V simulators and AI-powered knowledge management tools
+| Cells | Tile | Clock | Signoff |
+| --- | --- | --- | --- |
+| 827 | 160×100 µm | 40 MHz | No setup or hold violations across 9 corners, clean Magic DRC and LVS |
 
----
+**[Play it in your browser](https://rishi-mad.github.io/#pong)** or [look at its metal layers](https://rishi-mad.github.io/#layout).
 
-## 🚀 Featured Projects
+## Experience
 
-### 1. neo-alexandria ![Status](https://img.shields.io/badge/status-in%20progress-5B9BD5?style=flat) ![Visibility](https://img.shields.io/badge/visibility-public-4A90E2?style=flat)
+**Verification Engineer, System on Chip Extension Technologies** (August 2026 to present)
+- Built UVM environments for 2 units of a 16-lane BF16 vector core, checked against a C++/DPI-C model. They reached 95.7% and 92.3% functional coverage and exposed 2 RTL bugs, in stall handling and rounding.
+- Verified an async CDC FIFO with dual UVM agents and 6 SVAs. Checked 7,742 words with 0 mismatches and 100% functional coverage.
 
-AI-powered knowledge management system that helps you organize, search, and connect your notes and research with intelligent insights.
+**ASIC Design Engineer, Purdue STARS** (January to May 2026)
+- Designed the Pong chip above, with FSM-controlled physics, collision detection and 640×480 pixel generation at 60 Hz.
+- Demonstrated live gameplay on an FPGA driving a monitor.
 
-**Tech Stack**: React · TypeScript · Python · Vector DB · LLMs
+**Undergraduate Research, Vertically Integrated Projects** (August to December 2025)
+- Designed a custom accelerator that offloads Dijkstra's algorithm from a RISC-V processor. It cut total runtime 15% (2,884 to 2,465 cycles) and instruction count 7% (921 to 858).
 
-**Links**: 
-- 🔗 [Repo](https://github.com/ram-tewari/neo-alexandria)
+## Projects
 
-<details>
-  <summary><b>Key Features</b></summary>
+- **DDR3 memory controller** (in progress): an AXI4 subordinate with split read and write paths, RAW hazard tracking, per-bank state, refresh and timing-aware scheduling. I'm building a UVM constrained-random environment to verify it.
+- **USB full-speed peripheral**: a 12 Mb/s peripheral targeting 100 MHz, with a pipelined 32-bit AHB subordinate, a 64-byte FIFO, and TX and RX FSMs that support NRZI, bit stuffing, CRC-5 and CRC-16.
+- **Systolic array**: the control and data-movement subsystem for a 64-PE (8×8) array with custom FP8 MAC units. It completes an 8×8 FP8 matrix multiplication in 38 cycles at 100 MHz.
 
-- **Smart Organization**: Automatically categorize and tag your knowledge base
-- **Semantic Search**: Find information using natural language queries
-- **Knowledge Graph**: Visualize connections between concepts
-- **AI Insights**: Get summaries and insights from your collected knowledge
-</details>
+## Skills
 
----
+- **Languages:** SystemVerilog, VHDL, C, C++, Python, ARM and RISC-V assembly, Tcl, Bash
+- **Verification:** UVM, SVA, constrained-random verification, functional coverage, reference models
+- **Tools:** Questa/ModelSim, Synopsys Design Compiler, Verilator, Vivado, OpenLane, GTKWave, Git, Linux
 
-### 2. Study-Pal ![Status](https://img.shields.io/badge/status-finished-6FA8DC?style=flat) ![Visibility](https://img.shields.io/badge/visibility-public-4A90E2?style=flat)
+## Relevant coursework
 
-AI-powered study assistant with smart summarization, interactive flashcards, visual Q&A, and adaptive learning. Built with React, Flask, and NLP models.
+Computer Design & Prototyping · ASIC Design Lab · Digital System Design · Operating Systems Engineering · Microprocessor Systems & Interfacing · Data Structures & Algorithms · Advanced C Programming
 
-**Tech Stack**: Flask · React · TypeScript · Tailwind · T5/BLIP · SQLite · Vite
-
-**Links**: 
-- 🔗 [Repo](https://github.com/Rishi-Mad/Study-Pal)
-
-<details>
-  <summary><b>Features</b></summary>
-
-- **Smart Summarization**: T5-powered text summarization with keyword extraction
-- **Visual Q&A**: BLIP model for answering questions about diagrams and equations
-- **Flashcards**: Spaced repetition system for optimal retention
-- **Adaptive Quizzes**: Dynamic difficulty adjustment based on performance
-- **Analytics Dashboard**: Track progress and identify weak areas
-</details>
-
----
-
-### 3. RISC-V CPU Simulator ![Status](https://img.shields.io/badge/status-in%20progress-5B9BD5?style=flat) ![Visibility](https://img.shields.io/badge/visibility-private-7B8794?style=flat)
-
-Low-level CPU simulator implementing RISC-V architecture with support for custom instructions and pipeline visualization.
-
-**Tech Stack**: C · RISC-V Assembly
-
-<details>
-  <summary><b>Implementation Details</b></summary>
-
-- **Pipeline Stages**: Fetch, Decode, Execute, Memory, Writeback
-- **Hazard Detection**: Data and control hazard handling
-- **Custom Extensions**: Support for custom RISC-V instructions
-- **Debug Interface**: Step-through execution and register inspection
-</details>
-
----
-
-### 4. Fit-Friend ![Status](https://img.shields.io/badge/status-finished-6FA8DC?style=flat) ![Visibility](https://img.shields.io/badge/visibility-public-4A90E2?style=flat)
-
-AI-powered fitness form analysis using computer vision and machine learning. Real-time pose detection for multiple exercises with form scoring and personalized feedback.
-
-**Tech Stack**: Python · MediaPipe · OpenCV · React
-
-**Links**: 
-- 🔗 [Repo](https://github.com/Rishi-Mad/Fit-Friend)
-
-<details>
-  <summary><b>How It Works</b></summary>
-
-1. **Pose Detection**: MediaPipe detects 33 body landmarks in real-time
-2. **Exercise Recognition**: Automatically identifies exercise type from movements
-3. **Form Analysis**: Computes joint angles and scores form quality
-4. **Feedback Generation**: Provides personalized recommendations for improvement
-5. **Progress Tracking**: Downloadable workout reports with key frames
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-### 💻 Languages
-<div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</div>
-
-</td>
-<td valign="top" width="33%">
-
-### 🔧 Frameworks & Tools
-<div align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
-
-</td>
-<td valign="top" width="33%">
-
-### 🤖 AI/ML & Data
-<div align="center">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-</div>
-
-</td>
-</tr>
-</table>
-
----
-
----
-
-## 📊 GitHub Contributions
-
-<div align="center">
-  
-![snake gif](https://raw.githubusercontent.com/Rishi-Mad/Rishi-Mad/output/github-contribution-grid-snake.svg)
-
-</div>
-
-<div align="center">
-  <sub><i>🐍 Watch the snake eat my contributions!</i></sub>
-</div>
-
----
-
-## 💬 Let's Connect
-
-<div align="center">
-  <a href="mailto:rishimadipalli@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rishimadipalli@gmail.com-4A90E2?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/rishi-madipalli-123a89289/">
-    <img src="https://img.shields.io/badge/LinkedIn-Rishi_Madipalli-5B9BD5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub>If a project helps you, a ⭐ means a lot</sub>
-</div>
+![A snake eating my GitHub contributions](https://raw.githubusercontent.com/Rishi-Mad/Rishi-Mad/output/github-contribution-grid-snake.svg)
