@@ -2,7 +2,7 @@
 
 **I design and verify digital hardware.** I study computer engineering at Purdue University (May 2028), and ASIC design and verification is the work I want to do.
 
-[Portfolio](https://rishi-mad.github.io/) · [LinkedIn](https://www.linkedin.com/in/rishi-madipalli-123a89289/) · [Email](mailto:rishimadipalli@gmail.com)
+[Portfolio](https://rishi-mad.github.io/) · [LinkedIn](https://www.linkedin.com/in/rishi-mad/) · [Email](mailto:rishimadipalli@gmail.com)
 
 ## My chip
 
@@ -14,7 +14,7 @@ This is a piece of my two-player VGA Pong chip, straight from KLayout with every
 | --- | --- | --- | --- |
 | 827 | 160×100 µm | 40 MHz | No setup or hold violations across 9 corners, clean Magic DRC and LVS |
 
-**[Play it in your browser](https://rishi-mad.github.io/#pong)** or [look at its metal layers](https://rishi-mad.github.io/#layout).
+**[Explore its metal layers in your browser](https://rishi-mad.github.io/#layout)**
 
 ## Experience
 
